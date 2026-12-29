@@ -6,6 +6,7 @@ using ShirajFirstWebAPICodeFirst.Models;
 [Route("api/[controller]")]
 [ApiController]
 
+
 public class EmployeesController : ControllerBase
 {
     private readonly MyDbContext _context;
