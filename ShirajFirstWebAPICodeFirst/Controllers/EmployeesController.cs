@@ -5,8 +5,6 @@ using ShirajFirstWebAPICodeFirst.Models;
 
 [Route("api/[controller]")]
 [ApiController]
-
-
 public class EmployeesController : ControllerBase
 {
     private readonly MyDbContext _context;
@@ -17,7 +15,7 @@ public class EmployeesController : ControllerBase
 
     // GET: api/Employee
     [HttpGet]
-   // [Authorize(Roles = "User")]
+   //[Authorize(Roles = "User")]
 
     public async Task<ActionResult<IEnumerable<Employee>>> GetEmployee()
     {
