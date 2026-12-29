@@ -1,0 +1,6 @@
+@ShirajFirstWebAPICodeFirst_HostAddress = http://localhost:5022
+
+GET {{ShirajFirstWebAPICodeFirst_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
