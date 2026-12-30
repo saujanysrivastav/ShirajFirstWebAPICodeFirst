@@ -20,7 +20,7 @@ public class EmployeesController : ControllerBase
 
     // GET: api/Employee
     [HttpGet]
-   // [Authorize(Roles = "User")]
+    [Authorize(Roles = "User")]
 
     public async Task<ActionResult<IEnumerable<Employee>>> GetEmployee()
     {
